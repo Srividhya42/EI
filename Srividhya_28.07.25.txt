@@ -1,0 +1,15 @@
+linux and windows commands
+ls
+mkdir
+cd
+touch folder name
+vim
+git init
+git add .
+git status
+git commit
+git log
+ls -le
+rm filename/folder name
+rm rf
+

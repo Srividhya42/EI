@@ -1,0 +1,8 @@
+work flow of directory to local repo
+
+working directory -git add - staging area - git commit - local repo(git push ,pull or fetch)
+creating new project in GitHub. pull or push from local to global or global to local.
+branches 
+
+main project - production 
+if main project is affect  the production is also affect.

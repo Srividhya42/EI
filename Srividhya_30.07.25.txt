@@ -1,0 +1,26 @@
+merge conflict:
+(vim)create a new file in master branch (student.txt)
+git add .
+git status(option)
+git commit
+git push
+using the command(git checkout -b qa(any name)),create a new branch
+(vim)create a new file in qa branch
+git add .
+git status(option)
+git commit
+git push
+checkout to the master branch
+To merge the branch ,using(git merge qa)
+cat
+git add .
+git commit
+git log
+
+ROLL BACK TO THE PREVIOUS :
+git log
+copy the commit id from the git log
+git checkout and paste the copied id
+By retaking the previous code,using switch(git switch -c (branch name))
+code .c ->used for viewing that code in VS code
+

@@ -1,0 +1,17 @@
+electrical-normal switches 
+In electronics-transister
+two way switches,by gates that are
+      1.OR
+      2.AND
+      3.NOT
+      4.NOR
+      5.NAND
+      6.X-OR
+      7.X-NOR
+* there is a NEUTRAL (N) and PHASE(P) is there in a connection circuit.
+* I learned that 
+the phase is red and neutral is black in colour.
+the phase is (+)ve and the neutral is (-)ve terminals.
+the phase is connected with the switches and the neutral is connected with the bulbs. 
+Normally this is the basic of glowing the bulbs using switches with N and P.
+

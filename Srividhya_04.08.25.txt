@@ -1,0 +1,29 @@
+1)static Electricity-dc (battery)
+  dynamic electricity-flow of electrons.
+
+2)Voltage -> potential difference between two points.
+          ->  there is no voltage ,there is no current flow and
+              shortly = it pushes electric charges through wires.
+     1volt = 6.052x10^18
+     unit: volt
+3)Current->the flow of electrons.
+    1amp = 6.052x10^8 electrons per sec(same as 1volt)
+     unit: ampere
+
+(1VOLT PRODUCES 1 AMPERE CURRENT)
+A BEST EXAMPLE: In a filled water tank, there is the water flowing through pipes. 
+    Here ,the pipe = wire and the water = current
+     The amount of water flowing through a pipe per second. The pressure that pushes the water through the pipe.
+
+4)Resistor-resist/opposes the current.(heavy flow of current ,may be chances to damage the things/items. So there is the resistor to reduce the high flows).
+
+5)Power = VI. (watt/kw)
+And the another thing is, effect of flowing electrons.there is the electrons are slowly, moving but the effect that there is the changes and moves in electron is Power.  
+ 
+6) the total amount used over time.
+Energy= Power*time (or) V*I*T
+  unit: Joule(J)
+
+NOTE: the story of current
+         the famous scientist named Benjamin franklin ,he introduced that there is the protons are only to keep and safe the electrons.so the proton is pos charge and the electron is negative charge. But the reality is, the proton is the heaviest one then electrons only. It is not keeping and pulling the electrons. After some research, they find out , and concluded that the neg charge is the first, and then pos charge is the next. the truth is (-ve) to (+ve) of current flowing. But , we must consider and mention/put the blind that is (+ve) to (-ve). 
+this the old story of current charges.

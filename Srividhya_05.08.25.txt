@@ -1,0 +1,10 @@
+Tinker card using :
+diode(forward and reverse)
+   flows current in only one direction
+
+using battery,blow the light(led,9v bt, diode, resistor)
+C:\Users\abina\OneDrive\Pictures\Screenshots\Screenshot 2025-08-05 195919.png
+ 
+Half wave and full wave
+  using of (oscilloscope(2), led, diode, resistor)
+C:\Users\abina\OneDrive\Pictures\Screenshots\Screenshot 2025-08-05 195436.png 
